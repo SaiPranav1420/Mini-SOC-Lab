@@ -565,19 +565,6 @@ Mini-SOC-Lab/
 
 ---
 
-# Resume Description
-
-## Short Version
-
-Built a fully isolated SOC lab using Splunk Enterprise, VirtualBox, Windows, Kali Linux, and Ubuntu Server to practice SIEM deployment, centralized log collection, and security event analysis using SPL.
-
----
-
-## Detailed Version
-
-Designed and deployed a fully isolated Security Operations Center (SOC) lab using VirtualBox, Ubuntu Server, Windows, and Kali Linux. Configured Splunk Enterprise for centralized log ingestion and performed Windows event analysis using Splunk Search Processing Language (SPL). Implemented internal network segmentation, static IP configuration, and endpoint log forwarding through Splunk Universal Forwarder.
-
----
 
 # Conclusion
 
